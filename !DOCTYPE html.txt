@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>彭阳璐 - 美术教师个人简历</title>
+<style>
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+    background: #fdfcfb;
+    color: #2d2d2d;
+    line-height: 1.7;
+  }
+  .container {
+    display: flex;
+    min-height: 100vh;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  /* 左侧菜单 */
+  .sidebar {
+    width: 240px;
+    background: #ffffff;
+    border-right: 1px solid #f0f0f0;
+    padding: 32px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .sidebar h2 {
+    font-size: 20px;
+    margin: 0 0 20px;
+    color: #2b5a9e;
+    text-align: center;
+  }
+  .nav-btn {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 10px;
+    background: #f6f7f9;
+    text-align: left;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  .nav-btn.active {
+    background: #4a81d4;
+    color: #fff;
+  }
+  /* 右侧内容 */
+  .content {
+    flex: 1;
+    padding: 40px 32px;
+  }
+  .page {
+    display: none;
+  }
+  .page.active {
+    display: block;
+  }
+  .card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    border: 1px solid #f5f5f5;
+  }
+  .card h3 {
+    margin: 0 0 12px;
+    color: #2b5a9e;
+    font-size: 18px;
+  }
+  .section-title {
+    font-size: 22px;
+    margin-bottom: 24px;
+    color: #2d2d2d;
+  }
+  .highlight {
+    color: #2b5a9e;
+    font-weight: 600;
+  }
+  ul {
+    padding-left: 20px;
+    margin: 8px 0;
+  }
+  li {
+    margin-bottom: 6px;
+  }
+  /* 作品分类 */
+  .portfolio-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 12px;
+  }
+  .portfolio-item {
+    background: #f7f8fa;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+  }
+  .portfolio-item .title {
+    font-weight: 600;
+    color: #2b5a9e;
+    margin-bottom: 4px;
+  }
+</style>
+</head>
+
+<body>
+<div class="container">
+  <!-- 左侧菜单 -->
+  <div class="sidebar">
+    <h2>彭阳璐 · 美术教师</h2>
+    <button class="nav-btn active" onclick="show(0)">个人简介</button>
+    <button class="nav-btn" onclick="show(1)">教学能力</button>
+    <button class="nav-btn" onclick="show(2)">教学成果</button>
+    <button class="nav-btn" onclick="show(3)">作品展示</button>
+    <button class="nav-btn" onclick="show(4)">工作经历</button>
+    <button class="nav-btn" onclick="show(5)">证书荣誉</button>
+  </div>
+
+  <!-- 右侧内容 -->
+  <div class="content">
+    <!-- 0 个人简介 -->
+    <div class="page active" id="p0">
+      <div class="section-title">个人简介</div>
+      <div class="card">
+        <p>姓名：彭阳璐｜性别：女｜出生：2002.07｜民族：汉</p >
+        <p>现居：湖北省安陆市</p >
+        <p>电话：<span class="highlight">18071199201</span></p >
+        <p>邮箱：<span class="highlight">1713332039@qq.com</span></p >
+      </div>
+      <div class="card">
+        <h3>教育背景</h3>
+        <p>2020.09–2024.06</p >
+        <p><strong>电子科技大学成都学院｜动画专业｜本科</strong></p >
+        <p>主修：计算机图形处理、中外美术史、设计构成、动画制作流程</p >
+      </div>
+      <div class="card">
+        <h3>个人优势</h3>
+        <p>• 擅长 <span class="highlight">中小学美术教学、创意创作、素描色彩、手工综合材料</span></p >
+        <p>• 能独立带班、课堂氛围好、擅长引导学生完成创作</p >
+        <p>• 动画专业背景，可开展<span class="highlight">创意绘画、插画、简单动画</span>特色课程</p >
+      </div>
+    </div>
+
+    <!-- 1 教学能力 -->
+    <div class="page" id="p1">
+      <div class="section-title">教学能力</div>
+      <div class="card">
+        <h3>可教授学段 & 课程</h3>
+        <ul>
+          <li>小学 1–6 年级：创意美术、简笔画、色彩、手工、综合材料</li>
+          <li>初中 7–9 年级：素描基础、色彩、创作、艺术鉴赏</li>
+          <li>特色课：插画、手绘、简单定格动画、视觉创作</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>教学能力亮点</h3>
+        <ul>
+          <li>可独立完成备课、上课、课堂管理、作品点评全流程</li>
+          <li>擅长引导学生从几何图形观察事物，建立科学的观察与造型方法</li>
+          <li>擅长引导学生从观察到创作，提升画面表达与想象力</li>
+          <li>课堂节奏稳定，学生参与度高，适合长期带班</li>
+          <li>接受过<span class="highlight">全国AI赋能教育教师培训</span>，教学方法前沿</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 2 教学成果 -->
+    <div class="page" id="p2">
+      <div class="section-title">教学成果</div>
+      <div class="card">
+        <h3>教学经验成果</h3>
+        <ul>
+          <li>公立初中 <strong>七、八年级美术教学 1.5 年</strong>，每周 16 课时</li>
+          <li>独立完成课堂创作教学，学生作品完成度高</li>
+          <li>校级公开课比赛荣获 <strong>二等奖</strong></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>培训与荣誉</h3>
+        <ul>
+          <li>2025.10 代表学校参加 <strong>全国AI赋能教育教师培训</strong></li>
+          <li>持有 <strong>高中美术教师资格证</strong></li>
+          <li>多次指导学生完成绘画、创意类作品</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 3 作品展示 -->
+    <div class="page" id="p3">
+      <div class="section-title">作品展示</div>
+      <div class="card">
+        <h3>作品分类</h3>
+        <div class="portfolio-grid">
+          <div class="portfolio-item">
+            <div class="title">教学成果展示</div>
+            <div style="font-size:14px;color:#666">学生作品 / 课堂创作</div>
+          </div>
+          <div class="portfolio-item">
+            <div class="title">个人手绘</div>
+            <div style="font-size:14px;color:#666">素描 / 色彩 / 速写</div>
+          </div>
+          <div class="portfolio-item">
+            <div class="title">个人板绘</div>
+            <div style="font-size:14px;color:#666">数字绘画 / 插画</div>
+          </div>
+          <div class="portfolio-item">
+            <div class="title">其他媒介创作</div>
+            <div style="font-size:14px;color:#666">手工 / 综合材料</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 工作经历 -->
+    <div class="page" id="p4">
+      <div class="section-title">工作经历</div>
+      <div class="card">
+        <h3>涢东学校（公立）｜初中美术教师</h3>
+        <p>2024.09 – 2025.12</p >
+        <ul>
+          <li>担任七、八年级美术教学，每周16课时</li>
+          <li>负责素描、色彩、创意创作、艺术鉴赏等课程</li>
+          <li>2025.10 参加全国AI赋能教育教师培训</li>
+          <li>校级公开课比赛 二等奖</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>小木马美学馆｜美术助教</h3>
+        <p>2021.07 – 2021.09</p >
+        <ul>
+          <li>协助1–5年级美术课堂管理与创作指导</li>
+          <li>带领学生完成手工、绘画与简单动画创作</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 5 证书荣誉 -->
+    <div class="page" id="p5">
+      <div class="section-title">证书荣誉</div>
+      <div class="card">
+        <ul>
+          <li>高中美术教师资格证</li>
+          <li>普通话二级乙等</li>
+          <li>四川省英语三级合格证</li>
+          <li>英国生态设计奖铜奖</li>
+          <li>香港数字艺术设计大赛二等奖</li>
+          <li>中国视觉艺术年鉴银奖</li>
+          <li>米兰设计周三等奖</li>
+          <li>校级一等奖学金 ×2</li>
+          <li>优秀毕业生</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const btns = document.querySelectorAll('.nav-btn');
+  const pages = document.querySelectorAll('.page');
+  function show(index) {
+    btns.forEach((b, i) => {
+      b.classList.toggle('active', i === index);
+    });
+    pages.forEach((p, i) => {
+      p.classList.toggle('active', i === index);
+    });
+  }
+</script>
+</body>
+</html>
